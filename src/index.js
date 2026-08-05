@@ -74,6 +74,10 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 app.use('/uploads', express.static(path.join(__dirname, '../uploads')));
 
+app.get('/', (req, res) => {
+  res.json({ status: 'ok', message: 'Khatu Shyam Temple API Server is running', health: '/api/health' });
+});
+
 app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', domain: 'khatushyamdhamchhutmalpur.com', message: 'Khatu Shyam Temple API is running' });
 });
