@@ -13,6 +13,7 @@ import blogRoutes from './routes/blogs.js';
 import adminRoutes from './routes/admin.js';
 import uploadRoutes from './routes/upload.js';
 import committeeRoutes from './routes/committee.js';
+import galleryRoutes from './routes/gallery.js';
 import sitemapRoutes from './routes/sitemap.js';
 
 import helmet from 'helmet';
@@ -67,6 +68,7 @@ app.use('/api/donations', donationRoutes);
 app.use('/api/blogs', blogRoutes);
 app.use('/api/upload', uploadRoutes);
 app.use('/api/committee', committeeRoutes);
+app.use('/api/gallery', galleryRoutes);
 app.use('/', sitemapRoutes);
 
 // Serve static files from the uploads directory
